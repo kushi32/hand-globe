@@ -12,6 +12,7 @@ Hold the Earth in your hand using your webcam.
 - ✊ Fist: hide the globe
 - ↔️ Tilt your hand: spin the globe
 - 👉 Poke with your other hand: switch planet (Earth → night → Moon)
+- ✨ Stars orbit the globe and burst when you switch planets
 
 ## Built with
 - [MediaPipe Hand Landmarker](https://developers.google.com/mediapipe/solutions/vision/hand_landmarker) for hand tracking
