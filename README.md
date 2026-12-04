@@ -11,6 +11,7 @@ Hold the Earth in your hand using your webcam.
 - 🤏 Pinch: resize the globe
 - ✊ Fist: hide the globe
 - ↔️ Tilt your hand: spin the globe
+- 👉 Poke with your other hand: switch planet (Earth → night → Moon)
 
 ## Built with
 - [MediaPipe Hand Landmarker](https://developers.google.com/mediapipe/solutions/vision/hand_landmarker) for hand tracking
